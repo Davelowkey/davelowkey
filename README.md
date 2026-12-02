@@ -13,10 +13,17 @@
 dni criteria .. Proshippers, darkshippers, Comshippers etc etc
 
 TCC, MAP
+
 Looey haters or just people who hate on all my favorites in general.,.
+
 if u wanna drag me into drama
+
 if you give unwanted criticism to my art or ponies
+
+this is more of a iwc but vristav shippers and vriska defenders yep yep
+
  i will add more ok
+ 
  </details>
 </th></table>
 
